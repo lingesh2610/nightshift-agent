@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-23T02:20:59.535Z",
+  "data": [
+    {
+      "file": "./sample-repo/vulnerable.ts",
+      "line": 3,
+      "pattern": "DEBUG_TRUE",
+      "snippet": "const debug = true;...",
+      "severity": "Medium",
+      "reason": "Potential security issue detected.",
+      "remediation": "Review and sanitize input/configuration."
+    },
+    {
+      "file": "./sample-repo/vulnerable.ts",
+      "line": 5,
+      "pattern": "SQL_INJECTION",
+      "snippet": "const query = \"SELEC...",
+      "severity": "High",
+      "reason": "Potential SQL injection via raw concatenation.",
+      "remediation": "Use parameterized queries."
+    }
+  ]
+}

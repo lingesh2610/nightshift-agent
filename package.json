@@ -1,22 +1,13 @@
 {
-  "name": "nightshift-agent",
-  "private": true,
-  "type": "module",
+  "name": "nightwatch-security-patrol",
+  "version": "1.0.0",
+  "description": "Continuous security scanning for local repositories.",
   "scripts": {
-    "start": "tsx quickstart.ts",
-    "typecheck": "tsc --noEmit",
-    "validate": "omega validate --spec omega.agent.json --json",
-    "workflow": "omega workflow run omega.workflow.json --input \"hello\" --json",
-    "framework": "omega framework check .omega/framework/nightshift-agent/omega.framework.json --json",
-    "check:scaffold": "tsx scripts/check-scaffold.ts",
-    "prepack": "npm run check:scaffold"
-  },
-  "dependencies": {
-    "@future-agi/omega-core": "1.9.0"
+    "start": "ts-node src/main.ts",
+    "build": "tsc --project tsconfig.json"
   },
   "devDependencies": {
-    "@types/node": "^22.15.21",
-    "tsx": "^4.19.4",
-    "typescript": "^5.8.3"
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
