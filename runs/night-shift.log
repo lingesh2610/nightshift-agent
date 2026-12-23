@@ -1,0 +1,174 @@
+2026-12-22T17:45:46.716Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T17:45:46.717Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T17:45:46.719Z - Scan complete.
+2026-12-22T17:46:40.941Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T17:46:40.941Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T17:46:40.943Z - Scan complete.
+2026-12-22T17:47:12.132Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T17:47:12.133Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T17:47:12.135Z - Scan complete.
+2026-12-22T17:48:55.753Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T17:48:55.754Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T17:48:55.759Z - Scan complete.
+2026-12-22T17:58:58.708Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T17:58:58.708Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T17:58:58.710Z - Scan complete.
+2026-12-22T18:09:01.195Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:09:01.196Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:09:01.197Z - Scan complete.
+2026-12-22T18:19:03.456Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:19:03.457Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:19:03.458Z - Scan complete.
+2026-12-22T18:29:05.869Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:29:05.870Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:29:05.872Z - Scan complete.
+2026-12-22T18:39:08.252Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:39:08.253Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:39:08.255Z - Scan complete.
+2026-12-22T18:49:10.500Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:49:10.501Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:49:10.502Z - Scan complete.
+2026-12-22T18:59:12.749Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T18:59:12.749Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T18:59:12.751Z - Scan complete.
+2026-12-22T19:09:18.127Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:09:18.129Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:09:18.131Z - Scan complete.
+2026-12-22T19:19:20.476Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:19:20.478Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:19:20.480Z - Scan complete.
+2026-12-22T19:29:22.773Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:29:22.774Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:29:22.777Z - Scan complete.
+2026-12-22T19:39:25.069Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:39:25.071Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:39:25.074Z - Scan complete.
+2026-12-22T19:49:27.337Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:49:27.338Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:49:27.340Z - Scan complete.
+2026-12-22T19:59:29.678Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T19:59:29.680Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T19:59:29.682Z - Scan complete.
+2026-12-22T20:09:32.016Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:09:32.017Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:09:32.019Z - Scan complete.
+2026-12-22T20:19:34.385Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:19:34.387Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:19:34.389Z - Scan complete.
+2026-12-22T20:29:36.651Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:29:36.653Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:29:36.655Z - Scan complete.
+2026-12-22T20:39:39.058Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:39:39.059Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:39:39.061Z - Scan complete.
+2026-12-22T20:49:41.447Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:49:41.449Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:49:41.451Z - Scan complete.
+2026-12-22T20:59:43.862Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T20:59:43.864Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T20:59:43.866Z - Scan complete.
+2026-12-22T21:09:46.310Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:09:46.311Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:09:46.313Z - Scan complete.
+2026-12-22T21:19:48.835Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:19:48.837Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:19:48.840Z - Scan complete.
+2026-12-22T21:29:51.119Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:29:51.121Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:29:51.123Z - Scan complete.
+2026-12-22T21:39:53.481Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:39:53.483Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:39:53.484Z - Scan complete.
+2026-12-22T21:49:55.893Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:49:55.894Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:49:55.896Z - Scan complete.
+2026-12-22T21:59:58.308Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T21:59:58.310Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T21:59:58.312Z - Scan complete.
+2026-12-22T22:10:00.762Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T22:10:00.764Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T22:10:00.766Z - Scan complete.
+2026-12-22T22:20:03.151Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T22:20:03.153Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T22:20:03.155Z - Scan complete.
+2026-12-22T22:30:05.408Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T22:30:05.409Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T22:30:05.411Z - Scan complete.
+2026-12-22T22:40:07.690Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T22:40:07.691Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T22:40:07.693Z - Scan complete.
+2026-12-22T22:50:10.070Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T22:50:10.072Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T22:50:10.075Z - Scan complete.
+2026-12-22T23:00:12.499Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:00:12.501Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:00:12.503Z - Scan complete.
+2026-12-22T23:10:14.809Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:10:14.811Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:10:14.814Z - Scan complete.
+2026-12-22T23:20:17.194Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:20:17.195Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:20:17.197Z - Scan complete.
+2026-12-22T23:30:19.472Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:30:19.474Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:30:19.476Z - Scan complete.
+2026-12-22T23:40:21.890Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:40:21.892Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:40:21.895Z - Scan complete.
+2026-12-22T23:50:24.216Z - Scanning file: ./sample-repo/safe.ts
+2026-12-22T23:50:24.218Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-22T23:50:24.220Z - Scan complete.
+2026-12-23T00:00:26.496Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:00:26.498Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:00:26.501Z - Scan complete.
+2026-12-23T00:10:28.856Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:10:28.858Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:10:28.861Z - Scan complete.
+2026-12-23T00:20:31.266Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:20:31.268Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:20:31.270Z - Scan complete.
+2026-12-23T00:30:33.779Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:30:33.780Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:30:33.783Z - Scan complete.
+2026-12-23T00:40:36.107Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:40:36.108Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:40:36.110Z - Scan complete.
+2026-12-23T00:50:38.499Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T00:50:38.501Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T00:50:38.503Z - Scan complete.
+2026-12-23T01:00:40.772Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:00:40.773Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:00:40.776Z - Scan complete.
+2026-12-23T01:10:43.123Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:10:43.125Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:10:43.127Z - Scan complete.
+2026-12-23T01:20:45.440Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:20:45.441Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:20:45.443Z - Scan complete.
+2026-12-23T01:30:47.821Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:30:47.822Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:30:47.825Z - Scan complete.
+2026-12-23T01:40:50.172Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:40:50.173Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:40:50.176Z - Scan complete.
+2026-12-23T01:50:52.490Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T01:50:52.491Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T01:50:52.493Z - Scan complete.
+2026-12-23T02:00:54.888Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T02:00:54.890Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T02:00:54.892Z - Scan complete.
+2026-12-23T02:10:57.159Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T02:10:57.161Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T02:10:57.163Z - Scan complete.
+2026-12-23T02:20:59.532Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T02:20:59.533Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T02:20:59.535Z - Scan complete.
+2026-12-23T11:27:44.997Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T11:27:44.999Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T11:27:45.002Z - Scan complete.
+2026-12-23T11:28:23.474Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T11:28:23.476Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T11:28:23.478Z - Scan complete.
+2026-12-23T11:28:32.287Z - Scanning file: ./sample-repo/safe.ts
+2026-12-23T11:28:32.289Z - Scanning file: ./sample-repo/vulnerable.ts
+2026-12-23T11:28:32.291Z - Scan complete.
